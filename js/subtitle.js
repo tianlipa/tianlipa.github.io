@@ -154,7 +154,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "茕茕白兔, 东走西顾.<br>衣不如新, 人不如故.",
         "我有一所房子,<br>面朝大海, 春暖花开.",
         "命使我乃鬼殺奸除",
-        "I wanted to give you this<br>as a reminder...<br>not to look back.",
+        // "I wanted to give you this<br>as a reminder...<br>not to look back.",
         "人到洛阳花似锦,<br>偏我来时不逢春.",
         "我们是不死之身.",
         "在一切都被改变的未来再会",
@@ -357,6 +357,9 @@ document.addEventListener("DOMContentLoaded", function () {
         "我让你不戴帽子",
         "朋友就像雪花",
         "搞不好你也是个相当怪的怪人.",
+        "Mein Führer, I can walk!",
+        "没能成为人",
+        "Don't look back",
         "and that's all i wrote."
     ];
     var randomIndex = Math.floor(Math.random() * paragraphs.length);
