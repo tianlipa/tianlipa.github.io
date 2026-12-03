@@ -360,6 +360,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "Mein Führer, I can walk!",
         "没能成为人",
         "Don't look back",
+        "the motto was just a lie.",
         "and that's all i wrote."
     ];
     var randomIndex = Math.floor(Math.random() * paragraphs.length);
