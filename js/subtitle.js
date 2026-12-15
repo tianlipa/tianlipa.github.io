@@ -361,6 +361,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "没能成为人",
         "Don't look back",
         "the motto was just a lie.",
+        "直至与惊天动地<br>前所未有的恶魔邂逅那天",
         "and that's all i wrote."
     ];
     var randomIndex = Math.floor(Math.random() * paragraphs.length);
